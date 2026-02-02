@@ -6,13 +6,13 @@ import { AnimatedThemeToggler } from "@/components/ui/animated-theme-toggler";
 
 const navItems = [
   {
-    name: "Home",
+    name: "Accueil",
     url: "/",
     icon: Home,
   },
   {
-    name: "About",
-    url: "#about",
+    name: "Outil",
+    url: "/calculateur",
     icon: Info,
   },
   {

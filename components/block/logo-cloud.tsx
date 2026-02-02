@@ -17,7 +17,7 @@ type LogoCloudProps = React.ComponentProps<"div"> & {
 export function LogoCloud({ logos }: LogoCloudProps) {
   return (
     <div className="relative w-full py-6">
-      <InfiniteSlider gap={42} reverse speed={60} speedOnHover={20}>
+      <InfiniteSlider gap={42} reverse>
         {logos.map((logo) => (
           <img
             alt={logo.alt}
